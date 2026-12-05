@@ -1,0 +1,13 @@
+case,name,dob,email,id_expiry,expected_issues
+valid,Avery Rivera,1991-04-12,avery.rivera@example.com,2030-06-01,
+valid,Jordan Nguyen,1985-09-30,jordan.nguyen@example.com,2029-01-15,
+valid,Casey Patel,1999-02-14,casey.patel@example.com,2031-11-20,
+missing_name,,1990-05-14,no.name@example.com,2030-01-01,MISSING_NAME
+underage,Riley Okafor,2012-05-14,riley.okafor@example.com,2030-01-01,UNDERAGE
+age_18_today,Morgan Schmidt,2008-12-05,morgan.schmidt@example.com,2030-01-01,
+age_17,Taylor Tanaka,2008-12-06,taylor.tanaka@example.com,2030-01-01,UNDERAGE
+expired,Quinn Silva,1980-03-03,quinn.silva@example.com,2026-12-04,ID_EXPIRED
+expiry_today,Jamie Murphy,1980-03-03,jamie.murphy@example.com,2026-12-05,
+bad_email,Devon Haddad,1975-07-07,devon.haddad@@example.com,2030-01-01,BAD_EMAIL
+sanctioned,Viktor Blocklistov,1970-01-01,v.b@example.com,2030-01-01,SANCTIONS_MATCH
+sanctioned_reordered,"Denylist, Amara",1972-02-02,a.d@example.com,2030-01-01,SANCTIONS_MATCH

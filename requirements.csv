@@ -1,0 +1,19 @@
+id,area,requirement,priority
+REQ-CHAT-01,Chatbot,Escalate to a human agent when asked or after 2 unrecognised messages in a row,Must
+REQ-CHAT-02,Chatbot,Collect the KYC details (name; date of birth; email; ID expiry) one question at a time,Must
+REQ-NLP-01,NLP,Classify at least 4 intents (open account; check status; report fraud; human agent) with 90% accuracy or better,Must
+REQ-NLP-02,NLP,Cope with typos; capital letters and punctuation,Should
+REQ-NLP-03,NLP,Return "unknown" for out-of-scope or empty input instead of guessing,Must
+REQ-KYC-01,KYC,Reject an application with a missing name,Must
+REQ-KYC-02,KYC,Reject applicants under 18 (turning 18 today is allowed),Must
+REQ-KYC-03,KYC,Reject expired ID documents (expiring today is allowed),Must
+REQ-KYC-04,KYC,Flag sanctions-list matches regardless of case or name order,Must
+REQ-KYC-05,KYC,Reject malformed email addresses,Should
+REQ-AML-01,AML,Flag a single cash transaction above 10000 (exactly 10000 is not flagged),Must
+REQ-AML-02,AML,Flag structuring: 3 or more cash deposits of 8000-9999.99 within 72 hours totalling over 10000,Must
+REQ-AML-03,AML,Flag any transaction with a high-risk country (IR; KP; SY; MM),Must
+REQ-AML-04,AML,Raise no alerts on normal low-value activity,Should
+REQ-INT-01,Integration,Submit verified KYC data to core banking and retry up to 3 times on timeout,Must
+REQ-SCAL-01,Scalability,Handle 200 concurrent chat sessions without errors,Should
+REQ-PERF-01,Performance,Classify a message in under 50 ms on average,Should
+REQ-PERF-02,Performance,Analyse 10000 transactions in under 5 seconds,Should
